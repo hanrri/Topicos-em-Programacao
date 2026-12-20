@@ -10,4 +10,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Compila e confere os exemplos dos enunciados
-        run: ./testar.sh
+        run: ./testar.sh --ci
